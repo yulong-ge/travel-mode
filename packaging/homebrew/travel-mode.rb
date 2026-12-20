@@ -6,7 +6,8 @@ class TravelMode < Formula
   homepage "https://github.com/yulong-ge/travel-mode"
   url "https://github.com/yulong-ge/travel-mode/archive/refs/tags/vPLACEHOLDER.tar.gz"
   sha256 "PLACEHOLDER"
-  license "MIT"
+  # MITNC-1.0 (LicenseRef-MITNC-1.0); source-available (non-OSI), for personal tap only.
+  license :cannot_represent
   depends_on "python@3.12"
 
   resource "textual" do

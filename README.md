@@ -3,6 +3,7 @@
 **English | [简体中文](README.zh-CN.md)**
 
 [![CI](https://github.com/yulong-ge/travel-mode/actions/workflows/ci.yml/badge.svg)](https://github.com/yulong-ge/travel-mode/actions/workflows/ci.yml)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 `travel-mode` is a macOS command-line tool for running longer on battery. It changes power
 settings, pauses background programs you choose (sync clients, backups, updaters, heavy apps,
@@ -290,4 +291,4 @@ Details on every behavior, limit and exit code: [docs/reference.md](docs/referen
 ## Contributing and license
 
 [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) ·
-[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [MIT](LICENSE)
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [MITNC-1.0](LICENSE)
