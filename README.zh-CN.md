@@ -3,6 +3,7 @@
 **[English](README.md) | 简体中文**
 
 [![CI](https://github.com/yulong-ge/travel-mode/actions/workflows/ci.yml/badge.svg)](https://github.com/yulong-ge/travel-mode/actions/workflows/ci.yml)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 `travel-mode` 是一个让 Mac 用电池撑得更久的命令行工具。它会调整电源设置，暂停你选定的后台程序（同步、
 备份、更新程序、占用高的 app、launchd 后台服务），并记录每一项改动，之后用 `travel-mode off` 一键恢复。
@@ -242,4 +243,4 @@ app 约节省 10 W；还通过界面恢复了一次真实会话，包括输入�
 ## 参与贡献与许可
 
 [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) ·
-[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [MIT](LICENSE)
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [MITNC-1.0](LICENSE)
